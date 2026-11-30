@@ -1,3 +1,3 @@
-export const domain = 'https://dev-register-api.avadev.cn'
+export const domain = 'https://dev-register-api.onlyone-aihua.com'
 export const signature = 'avatrade'
 
